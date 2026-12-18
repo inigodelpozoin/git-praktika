@@ -18,3 +18,5 @@ Proiektu profesional batean mota honetako gatazkak minimizatzeko, honako praktik
 * **Komunikazioa eta lanaren banaketa:** Taldearen arteko komunikazio ona mantendu eta zereginak moduluka banatu, bi pertsonak fitxategi bera aldi berean ukitu ez dezaten.
 * **Sinkronizazio maiztua:** Adar nagusitik (*main*) aldaketak maiz eguneratu (*pull* egin) norberaren lan-adarrera, aldaketak pilatu ez daitezen.
 * **Aldaketa txikiak:** *Commit* eta *Pull Request* txikiak eta sarriak egin, integrazioa errazteko.
+
+* <img width="666" height="150" alt="image" src="https://github.com/user-attachments/assets/5452fc96-67f8-4a66-9903-dbe67664820f" />
